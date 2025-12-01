@@ -29,7 +29,7 @@ Organização das segmentações para facilitar análise
 
 Melhoria da navegação geral entre páginas
 
-▶️ Próximos Passos
+ Próximos Passos
 
 As etapas seguintes do desafio incluem:
 
@@ -59,7 +59,7 @@ Aplicação de segmentações e estrutura revisada conforme o desafio.
 Página 3 — Página Complementar
 Pode ser explorada livremente com visualizações adicionais.
 
-📂 Arquivos Incluídos
+ Arquivos Incluídos
 
 Relatorio_Desafio.pbix — Arquivo principal do Power BI
 
@@ -67,7 +67,7 @@ Relatorio_Desafio.pbix — Arquivo principal do Power BI
 
 README.md — Documento com a descrição do projeto (este arquivo)
 
-💡 Observações Finais
+ Observações Finais
 
 Este desafio explora conceitos essenciais de design aplicados ao Power BI.
 O objetivo é permitir que você:
@@ -79,3 +79,4 @@ Melhore a experiência do usuário
 Desenvolva sua identidade visual
 
 E aprenda a navegar entre regras e criatividade
+
